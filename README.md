@@ -109,3 +109,13 @@ for block in result.content:
 - [QuickRouter Switch 配置 19 款客户端](https://doc.quickrouter.ai/docs/tutorial-quickstart-tool.html)
 - [多 IDE 共用 API 的配置与验证](https://quickrouter.ai/blog/multi-ide-shared-api-key-proxy-guide)
 - [Claude Code 原生 Messages 路径排查](https://quickrouter.ai/blog/claude-code-anthropic-base-url-migration-guide)
+
+---
+
+## Global Live Pricing, Migration & Creation Matrix
+
+- **Live 280+ Model API Pricing (7 Languages):** [English (`/en/pricing`)](https://quickrouter.ai/en/pricing) · [中文 (`/pricing`)](https://quickrouter.ai/pricing) · [日本語 (`/ja/pricing`)](https://quickrouter.ai/ja/pricing) · [한국어 (`/ko/pricing`)](https://quickrouter.ai/ko/pricing) · [Español (`/es/pricing`)](https://quickrouter.ai/es/pricing) · [Русский (`/ru/pricing`)](https://quickrouter.ai/ru/pricing) · [Tiếng Việt (`/vi/pricing`)](https://quickrouter.ai/vi/pricing)
+- **Billing-Group & Price History Ledger:** [API Price History Tracker](https://quickrouter.ai/en/pricing/history) · [Open GitHub Dataset (`llm-api-pricing-index`)](https://github.com/YunSongMax/llm-api-pricing-index)
+- **400+ Side-by-Side Monthly Cost Calculators:** [GPT-6.3 Astra vs Claude Opus 5.6](https://quickrouter.ai/en/compare/gpt-6-3-astra-vs-claude-opus-5-6) · [DeepSeek V4 Pro vs Claude Sonnet 5.5](https://quickrouter.ai/en/compare/deepseek-v4-pro-vs-claude-sonnet-5-5) · [All Comparisons](https://quickrouter.ai/en/compare)
+- **Gateway Cutover & SDK Tools:** [Migrate from OpenRouter](https://quickrouter.ai/en/switch/openrouter) · [cURL to Python/TS SDK Converter](https://quickrouter.ai/en/tools/curl-to-sdk) · [Wholesale & Enterprise API](https://quickrouter.ai/en/wholesale)
+- **Desktop 2.0 & 1,200+ No-Login Web Templates:** [Download Desktop 2.0](https://quickrouter.ai/en/download) · [Drama Studio 2.0](https://quickrouter.ai/en/studio) · [Studio 2.0 Template Library](https://studio.quickrouter.ai/templates)
